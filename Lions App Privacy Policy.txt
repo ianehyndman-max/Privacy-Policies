@@ -1,0 +1,21 @@
+Lions App Privacy Policy
+
+The data the app collects
+This app does not collect data.
+
+The Data that is stored by the app
+The only data that is stored and used by the app is the club member data that is manually added by the club administration. This data is
+Name
+Email
+Phone number
+
+Each member has the ability to update their own information
+
+The app also records the member name against an event and role if the member volunteers for that role. This data is saved on the server
+
+Whether it is possible to request deletion of this data.
+The data can be removed by the club administrator or it can be changed by the member themselves.
+
+
+How you want to be contacted in case someone wishes to ask for clarification/deletion of data/report security vulnerability.
+For any questions regarding data please contact your club administrator
