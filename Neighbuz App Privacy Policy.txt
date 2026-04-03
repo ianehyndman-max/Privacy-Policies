@@ -1,0 +1,22 @@
+Neighbuz App Privacy Policy
+
+All alerts raised in the app are anonymous to other users.
+
+The data the app collects
+Name
+Mobile phone number - This is used for authentication purposes.
+Address - This is used for location purposes.
+Current location - This is only obtained when the current location button is pressed and is recorded as a one-off event. The app does not track location on an ongoing basis.
+Alerts raised - The app stores a record of alerts raised, the user who raised them, and the date and time.
+
+Publicly available data
+Users can see the alerts they have raised.
+Users can also see anonymous alerts raised by others within the set radius, currently 2 km. Admins are the only people with access to the identifying data behind those alerts. That data may be shared with law enforcement where legally required.
+
+Each member has the ability to update their own information.
+
+Whether it is possible to request deletion of this data.
+The data can be removed by an administrator or changed by the member themselves.
+
+How you want to be contacted in case someone wishes to ask for clarification, deletion of data, or to report a security vulnerability.
+For any questions regarding data, please use the contact details listed on the website www.neighbuz.com.
